@@ -183,7 +183,7 @@ function ParticipantesModal(props){
           return React.createElement("div",{key:nm,style:{display:"flex",alignItems:"center",gap:10,background:"#f8fafc",borderRadius:10,padding:"8px 12px"}},
             React.createElement("div",{style:{width:28,height:28,borderRadius:"50%",background:PALETTE[i%PALETTE.length],display:"flex",alignItems:"center",justifyContent:"center",color:"white",fontSize:12,fontWeight:"bold",flexShrink:0}},nm[0].toUpperCase()),
             React.createElement("span",{style:{flex:1,fontSize:14,fontWeight:500}},nm),
-            React.createElement("button",{onClick:function(){eliminar(nm);},style:{width:28,height:28,borderRadius:8,border:"none",background:"transparent",fontSize:18,cursor:"pointer",color:"#94a3b8"}},"x")
+            React.createElement("button",{onClick:function(){eliminar(nm);},style:{width:28,height:28,borderRadius:8,border:"none",background:"transparent",fontSize:18,cursor:"pointer",color:"#94a3b8"}},"✕")
           );
         })
       ),
